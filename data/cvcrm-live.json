@@ -1,20 +1,20 @@
 {
   "counters": [
     {
+      "c": "Tarcyla",
+      "m": "Nov/26",
+      "ln": 24,
+      "ls": 20,
+      "vi": 7,
+      "ve": 1
+    },
+    {
       "c": "João",
       "m": "Nov/26",
       "ln": 29,
       "ls": 23,
       "vi": 3,
       "ve": 0
-    },
-    {
-      "c": "Tarcyla",
-      "m": "Nov/26",
-      "ln": 23,
-      "ls": 19,
-      "vi": 7,
-      "ve": 1
     },
     {
       "c": "Samila",
@@ -274,7 +274,7 @@
     }
   ],
   "lastEvent": {
-    "ts": "2026-11-28T12:09:21.762Z",
+    "ts": "2026-11-28T20:00:48.340Z",
     "source": "github-actions:sync-cvcrm"
   }
 }
