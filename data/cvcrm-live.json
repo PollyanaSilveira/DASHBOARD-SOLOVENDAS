@@ -1,6 +1,14 @@
 {
   "counters": [
     {
+      "c": "Samila",
+      "m": "Dez/26",
+      "ln": 3,
+      "ls": 10,
+      "vi": 1,
+      "ve": 0
+    },
+    {
       "c": "Tarcyla",
       "m": "Dez/26",
       "ln": 5,
@@ -22,14 +30,6 @@
       "ln": 2,
       "ls": 7,
       "vi": 0,
-      "ve": 0
-    },
-    {
-      "c": "Samila",
-      "m": "Dez/26",
-      "ln": 3,
-      "ls": 9,
-      "vi": 1,
       "ve": 0
     },
     {
@@ -306,7 +306,7 @@
     }
   ],
   "lastEvent": {
-    "ts": "2026-12-13T00:24:43.709Z",
+    "ts": "2026-12-13T13:44:40.184Z",
     "source": "github-actions:sync-cvcrm"
   }
 }
