@@ -163,7 +163,7 @@
     {
       "c": "Samila",
       "m": "Mai/26",
-      "ln": 13,
+      "ln": 14,
       "ls": 14,
       "vi": 1,
       "ve": 0
@@ -306,7 +306,7 @@
     }
   ],
   "lastEvent": {
-    "ts": "2026-12-18T18:40:26.062Z",
+    "ts": "2026-12-18T22:27:56.559Z",
     "source": "github-actions:sync-cvcrm"
   }
 }
