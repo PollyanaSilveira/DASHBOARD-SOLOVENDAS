@@ -1,17 +1,9 @@
 {
   "counters": [
     {
-      "c": "Murilo",
-      "m": "Dez/26",
-      "ln": 3,
-      "ls": 9,
-      "vi": 0,
-      "ve": 0
-    },
-    {
       "c": "João",
       "m": "Dez/26",
-      "ln": 8,
+      "ln": 9,
       "ls": 18,
       "vi": 2,
       "ve": 0
@@ -19,9 +11,17 @@
     {
       "c": "Tarcyla",
       "m": "Dez/26",
-      "ln": 8,
+      "ln": 9,
       "ls": 14,
       "vi": 1,
+      "ve": 0
+    },
+    {
+      "c": "Murilo",
+      "m": "Dez/26",
+      "ln": 3,
+      "ls": 9,
+      "vi": 0,
       "ve": 0
     },
     {
@@ -338,7 +338,7 @@
     }
   ],
   "lastEvent": {
-    "ts": "2026-12-19T13:02:07.470Z",
+    "ts": "2026-12-19T17:38:21.127Z",
     "source": "github-actions:sync-cvcrm"
   }
 }
