@@ -1,6 +1,14 @@
 {
   "counters": [
     {
+      "c": "Murilo",
+      "m": "Jan/27",
+      "ln": 1,
+      "ls": 1,
+      "vi": 0,
+      "ve": 0
+    },
+    {
       "c": "Tarcyla",
       "m": "Dez/26",
       "ln": 27,
@@ -346,7 +354,7 @@
     }
   ],
   "lastEvent": {
-    "ts": "2027-01-01T03:48:43.100Z",
+    "ts": "2027-01-01T12:09:33.096Z",
     "source": "github-actions:sync-cvcrm"
   }
 }
