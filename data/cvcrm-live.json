@@ -1,6 +1,14 @@
 {
   "counters": [
     {
+      "c": "Tarcyla",
+      "m": "Jan/27",
+      "ln": 0,
+      "ls": 1,
+      "vi": 0,
+      "ve": 0
+    },
+    {
       "c": "João",
       "m": "Jan/27",
       "ln": 1,
@@ -362,7 +370,7 @@
     }
   ],
   "lastEvent": {
-    "ts": "2027-01-02T07:44:45.123Z",
+    "ts": "2027-01-02T14:52:19.325Z",
     "source": "github-actions:sync-cvcrm"
   }
 }
